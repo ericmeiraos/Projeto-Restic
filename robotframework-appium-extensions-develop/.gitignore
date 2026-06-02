@@ -1,0 +1,77 @@
+# ============================
+# Node.js / Frontend
+# ============================
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-error.log*
+
+# ============================
+# Python / Virtualenv
+# ============================
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.env
+.env.*/
+*.so
+*.pyd
+*.pyo
+*.egg-info/
+.eggs/
+
+# ============================
+# Robot Framework Outputs
+# ============================
+log.html
+report.html
+output.xml
+interactive_console_output.xml
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# ============================
+# Build & Distribution
+# ============================
+build/
+dist/
+pip-wheel-metadata/
+
+# ============================
+# Tooling & Caches
+# ============================
+.cache/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ============================
+# Editors / IDEs
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# Logs & Temp Files
+# ============================
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+
+# ============================
+# OS Files
+# ============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
